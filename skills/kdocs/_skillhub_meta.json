@@ -17,5 +17,7 @@
   "description_zh": "金山文档官方 Skill。对话即操作——知识一键存入、碎片内容整理、接龙转表格、文档转 Markdown、表格美化、收发表生成，全在一句话内完成。",
   "description_en": "Kdocs Skill. Turn conversations into actions — save knowledge instantly, organize fragments, convert to Markdown, beautify tables, generate forms, all within a conversation.",
   "iconSource": "https://openplatform-cdn.codebuddy.cn/public/skills/icons/kdocs.svg",
-  "installedContentHash": "sha256:bf9ac976cde9bdd26854eef39548f8506d7675c43a44785aaa94f6add7be51bc"
+  "installedContentHash": "sha256:bf9ac976cde9bdd26854eef39548f8506d7675c43a44785aaa94f6add7be51bc",
+  "iconLocalPath": "C:\\Users\\king\\.workbuddy\\skills\\kdocs\\_icon.svg",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/skills/icons/kdocs.svg"
 }
