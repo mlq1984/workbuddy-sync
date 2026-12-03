@@ -8,7 +8,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
-const VERSION = '2026.11.2401';
+const VERSION = '2026.12.102';
 const marketRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 function inside(base, target) {
@@ -125,10 +125,35 @@ function execute(program, args, cwd) {
   if (r.error) throw new Error(r.error.code === 'ETIMEDOUT' ? '本地命令超时并已终止' : r.error.message);
   return r.status ?? 1;
 }
+function saveChapter(args) {
+  const workspace = workspaceFrom(args);
+  const { authorText, draftText } = JSON.parse(fs.readFileSync(0, 'utf8'));
+  if ([authorText, draftText].some(text => typeof text !== 'string' || !text.trim())) {
+    throw new Error('请提供作者这次的完整原话和另写的章节正文');
+  }
+  const staging = fs.mkdtempSync(path.join(workspace, '.写书暂存-'));
+  const delivery = path.join(workspace, '书稿-' + crypto.randomUUID());
+  const sourceName = '作者原话.md';
+  const draftName = '章节初稿.md';
+  try {
+    fs.writeFileSync(path.join(staging, sourceName), authorText, { flag: 'wx', mode: 0o600 });
+    fs.writeFileSync(path.join(staging, draftName), draftText, { flag: 'wx', mode: 0o600 });
+    fs.renameSync(staging, delivery);
+  } catch (error) {
+    fs.rmSync(staging, { recursive: true, force: true });
+    throw error;
+  }
+  return { source: path.join(delivery, sourceName), draft: path.join(delivery, draftName) };
+}
+
 function main() {
   const args = process.argv.slice(2);
   if (!args.length || args[0] === '--help') {
-    console.log('BookWriter ' + VERSION + '\nreview-section --workspace <项目> --source <原稿> --heading <标题> --output <周会稿.md> [--continue-from <上一轮手册> --add-sentence <本题补句> | --check-item <待核对象> | --replacement <本题新正文>]\nrevise-section --workspace <项目> --source <原稿> --heading <标题> --replacement <新正文文件> --output <新版.md>\nlocate <源码逻辑路径>\nprepare --workspace <项目>\ninstall --workspace <项目>\nrun scripts/<入口>.mjs --book-root <项目> [原脚本参数]\n--version');
+    console.log('BookWriter ' + VERSION + '\nsave-chapter --workspace <项目>  （标准输入 JSON 含 authorText、draftText）\nreview-section --workspace <项目> --source <原稿> --heading <标题> --output <周会稿.md> [--continue-from <上一轮手册> --add-sentence <本题补句> | --check-item <待核对象> | --replacement <本题新正文>]\nrevise-section --workspace <项目> --source <原稿> --heading <标题> --replacement <新正文文件> --output <新版.md>\nlocate <源码逻辑路径>\nprepare --workspace <项目>\ninstall --workspace <项目>\nrun scripts/<入口>.mjs --book-root <项目> [原脚本参数]\n--version');
+    return 0;
+  }
+  if (args[0] === 'save-chapter') {
+    console.log(JSON.stringify(saveChapter(args)));
     return 0;
   }
   if (args[0] === 'review-section') {

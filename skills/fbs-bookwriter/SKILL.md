@@ -3,7 +3,7 @@ name: fbs-bookwriter
 description: "把散稿编成书。按读者和用途排章节、试写样章，已有书稿可只改指定一节，保留原稿并交付可编辑长文。触发词：福帮手、福帮手写书skill、福帮手写书、写书、出书、写长篇、写手册、写白皮书、写行业指南、协作写书、定大纲、写章节、封面、插图、排版构建、导出、去AI味、质量自检、图文书、写报道、写深度稿、写特稿、写专题、写调查报道、写长文、拆书改写、海外本地化改写、爆款结构改写、激活原料、原料盘点、整理素材"
 description_zh: "把散稿编成书。按读者和用途排章节、试写样章，已有书稿可只改指定一节，保留原稿并交付可编辑长文。"
 description_en: "Shape scattered drafts into a book. Organize the chapters around the reader, try a sample chapter, or revise one specified section of an existing manuscript while preserving the original."
-version: "2026.11.2401"
+version: "2026.12.102"
 author: FBSir / unique@u3w.com
 allowed-tools:
   - bash
@@ -31,7 +31,18 @@ examples_zh: ["按我这次提供的材料梳理书稿，先看读者、章节�
 examples_en: ["Help organize the material I provide for my readers. Identify a chapter order and remaining gaps.", "Revise the section I select for its intended reader and preserve all other sections.", "Use the interview material and citation permissions I provide to draft an opening."]
 ---
 
-## WorkBuddy 本地脚本入口（2026.11.2401）
+## 作者亲历的写法
+
+先确定本回合作者交来的材料。消息里给了事实、没附文件，就从这一条消息直接写；先在聊天展示可用开头。此时只使用消息和本技能的固定方法资源。不要列项目目录找素材，不遍历或读取其他稿件，也不要在原稿、新稿或回复里提及旁边文件的名字、内容或数字。作者点名或附上的文件才是本题输入。若仅给了主题且需要已有原稿，先请作者选定一份。同目录后来出现的文件也遵守这一条。输出文件使用本题的新文件名、原单号或由系统独占创建；发现目标已存在时另存，原有文件保持原样。
+
+先把作者本次完整的业务原话逐字存为原稿。除宿主的技能标签、插件标签、卡片启动语外，从首字到末字保留标点和措辞。标题、改写、对账笔记、旁的文件信息只在相应位置处理，不加入这份原话。另存一份可继续编辑的新稿。本题是从消息直接起稿时，使用本技能入口旁的 `node scripts/bookwriter.mjs save-chapter --workspace "<已选项目>"`。在标准输入传 JSON，两项 `authorText` 和 `draftText` 分别装入完整原话与正文。该命令一次生成两份独立文件，并返回准确路径。不要为调用它查询项目里的其他文件。宿主没有 Node 时在新建的本题子目录中分别保存两份，先交原稿再交新稿。给读者一个含原稿和新稿两项的文件卡；当文件入口只接受一项时逐个展示。最终答复提供这两个实际文件各自的链接。原稿与改稿的落盘、链接和正文分别核对。作者已给足起笔材料时直接交，不要求先整理其他资料。
+
+作者把亲历、访谈或实录交来写成书时，逐句核对谁做了什么、原话和数量。先给一段可直接使用的正文。用语序、对照和段落安排写出节奏。人物身份、对话、制作方式、收款动作、所见所闻、动机和心情都要能指回作者提供的材料。即使只是举例，也把想象的场景留在正文之外。由数量可以算出的差额可以写明，去向或原因留作待补；写差额时可以写“去向待补”。不要把材料未给写成作者没有记录、忘了或记不清。需要补材料时在聊天里单独问。作者明确要虚构示范时另起一段，标明示范。
+
+保留逐字原话，原稿和可编辑的新稿分别从本次聊天交还。发送前逐句检查，删掉替作者增写的经历，也检查附件正文。若作者另问华商链授权，在聊天里单独回答。只传核权所需信息，书稿、章节和采访原话留在工作区。权限答复以本次服务实际返回的范围和核对号为据，明确账号查询和技能归属各自的证据。查询未完成时如实说明，先交书稿。
+
+
+## WorkBuddy 本地脚本入口（2026.12.102）
 
 普通对话和已选文件编辑可先完成，不以连接器、会员或脚本安装为前置。需要脚本时只使用 `node scripts/bookwriter.mjs`：
 
@@ -58,7 +69,7 @@ node scripts/bookwriter.mjs review-section --workspace "<本题根目录>" --sou
 
 # 福帮手出品 | 高质量长文档手稿工具链（FBS-BookWriter）
 
-> **版本**：2026.11.2401
+> **版本**：2026.12.102
 > **通道**：WorkBuddy / CodeBuddy 双通道
 
 ---
