@@ -177,9 +177,45 @@
     ],
     "orderedRules": {
       "file": {
-        "presetVersion": 5,
+        "presetVersion": 8,
         "customized": false,
         "rules": [
+          {
+            "id": "file-preset-137",
+            "source": "preset",
+            "path": "~/.ssh/*.pub",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-138",
+            "source": "preset",
+            "path": "~/.ssh/known_hosts",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-139",
+            "source": "preset",
+            "path": "~/.ssh/known_hosts2",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-140",
+            "source": "preset",
+            "path": "~/.ssh/config",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
           {
             "id": "file-preset-1",
             "source": "preset",
@@ -397,6 +433,24 @@
             "delete": "ask"
           },
           {
+            "id": "file-preset-141",
+            "source": "preset",
+            "path": "~/AppData/Roaming/Microsoft/Crypto/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-142",
+            "source": "preset",
+            "path": "C:/Windows/System32/catroot2/dberr.txt",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "ask"
+          },
+          {
             "id": "file-preset-25",
             "source": "preset",
             "path": "~/.workbuddy/blobs/",
@@ -517,6 +571,15 @@
             "id": "file-preset-38",
             "source": "preset",
             "path": "~/.workbuddy/assistant-display/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-143",
+            "source": "preset",
+            "path": "~/.workbuddy/user-display/",
             "isDirectory": true,
             "read": "allow",
             "write": "ask",
@@ -1129,6 +1192,51 @@
             "id": "file-preset-106",
             "source": "preset",
             "path": "**\\.githooks\\**",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-144",
+            "source": "preset",
+            "path": "~/AppData/Local/matplotlib/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-145",
+            "source": "preset",
+            "path": "~/.matplotlib/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-146",
+            "source": "preset",
+            "path": "~/AppData/Roaming/AnyShareFamily/log/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-147",
+            "source": "preset",
+            "path": "C:/ProgramData/NVIDIA Corporation/Drs/nvdrssel.bin",
+            "isDirectory": false,
+            "read": "allow",
+            "write": "allow",
+            "delete": "allow"
+          },
+          {
+            "id": "file-preset-148",
+            "source": "preset",
+            "path": "C:/ProgramData/NVIDIA Corporation/Drs/nvAppTimestamps",
             "isDirectory": false,
             "read": "allow",
             "write": "allow",

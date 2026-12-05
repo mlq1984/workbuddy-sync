@@ -1,6 +1,7 @@
 {
-  "version": 4,
+  "version": 6,
   "enterpriseId": "",
-  "fetchedAt": 1793246778130,
-  "entries": []
+  "fetchedAt": 1796384058957,
+  "entries": [],
+  "cliPackages": []
 }

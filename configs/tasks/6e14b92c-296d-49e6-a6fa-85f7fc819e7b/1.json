@@ -1,0 +1,9 @@
+{
+  "subject": "新增 market_bench.py 计算每日全市场基准",
+  "description": "在 NAS 新增 tools/market_bench.py：从 kline_data 计算每个交易日的全市场7日前瞻基准（涨幅中位数、均值、上涨比例、广度），缓存到 market_bench.json，供验证与日报使用。只读 K 线，不改 scan_a.py。",
+  "activeForm": "新增市场基准计算模块",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1796429618705,
+  "updatedAt": 1796432625855
+}

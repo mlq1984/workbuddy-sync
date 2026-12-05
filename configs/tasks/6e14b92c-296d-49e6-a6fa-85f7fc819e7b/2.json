@@ -1,0 +1,9 @@
+{
+  "subject": "改造 future7_verify 为相对基准口径+去重",
+  "description": "修改 tools/future7_verify.py：每笔验证增加「同日全市场7日涨幅中位数」基准、超额 pp、相对判定（beat/lag）；对历史 44 笔做基准回填与重复计入去重（路畅科技 7 笔）；趋势与 HTML 报告同时展示绝对命中率与超额命中率。",
+  "activeForm": "改造验证口径为相对基准",
+  "status": "completed",
+  "id": "2",
+  "createdAt": 1796430022626,
+  "updatedAt": 1796432680342
+}
