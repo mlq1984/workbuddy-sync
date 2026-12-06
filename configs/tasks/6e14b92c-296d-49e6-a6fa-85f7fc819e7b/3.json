@@ -2,8 +2,8 @@
   "subject": "future7_daily 集成「不出手」广度闸门",
   "description": "选股前读取 market_bench.market_state()，breadth_ma10 ≥ 58 时不出手（不选股/不写预测/不加收藏，记 abstain 条目）；报告与 stdout 展示市场广度状态。配置在 future7_verify_config.json 的 abstain 块。",
   "activeForm": "集成不出手广度闸门",
-  "status": "in_progress",
+  "status": "completed",
   "id": "3",
   "createdAt": 1796432673228,
-  "updatedAt": 1796432688277
+  "updatedAt": 1796434387398
 }
