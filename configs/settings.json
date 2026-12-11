@@ -1772,7 +1772,7 @@
     "poster-gen-imagegen": "user-invocable-only"
   },
   "autoLaunchDesired": true,
-  "officeFileAssociationsRepairMarker": "v10:win32:5.11.3:C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\WorkBuddy.exe:WorkBuddy:user:1794502650000:aac,csv,doc,docm,docx,dot,dotm,dotx,html,jpeg,jpg,m4a,md,mp3,pdf,png,pot,potm,potx,ppt,pptm,pptx,txt,wav,webp,wps,wpt,xls,xlsm,xlsx,xlt,xltm,xltx,xmind",
+  "officeFileAssociationsRepairMarker": "v10:win32:5.12.3:C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\WorkBuddy.exe:C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.3:WorkBuddy:user:1796234242000:aac,csv,doc,docm,docx,dot,dotm,dotx,html,jpeg,jpg,m4a,md,mp3,pdf,png,pot,potm,potx,ppt,pptm,pptx,txt,wav,webp,wps,wpt,xls,xlsm,xlsx,xlt,xltm,xltx,xmind",
   "autoLaunchDefaultApplied": true,
   "pluginConfigs": {},
   "officeMarkdownDefaultClaimAttempted": true,
