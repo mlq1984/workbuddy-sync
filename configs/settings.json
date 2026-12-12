@@ -25,12 +25,12 @@
     "workbuddy-pptx@workbuddy-builtin": true,
     "workbuddy-docx@workbuddy-builtin": true,
     "wecom-a2a-auth@workbuddy-builtin": true,
-    "browser-use@workbuddy-browser-use": true,
+    "browser-use@workbuddy-browser-use": false,
     "wecom-unified@workbuddy-wecom-unified": false,
     "tencent-docs@workbuddy-connector-plugins-official": false,
     "tmeet@workbuddy-connector-plugins-official": false,
     "tencent-xmind@workbuddy-builtin": true,
-    "computer-use@workbuddy-computer-use": true
+    "computer-use@workbuddy-computer-use": false
   },
   "claw": {
     "channels": {
@@ -1769,7 +1769,20 @@
     "example_me": "user-invocable-only",
     "zoom-out": "user-invocable-only",
     "cn-ecommerce-search": "user-invocable-only",
-    "poster-gen-imagegen": "user-invocable-only"
+    "poster-gen-imagegen": "user-invocable-only",
+    "image-generation": "user-invocable-only",
+    "mxai-mj-draw": "user-invocable-only",
+    "ai-painting-workflow": "user-invocable-only",
+    "ai-poster-generation-editing": "user-invocable-only",
+    "agnes-ai-free": "user-invocable-only",
+    "agnes-model-generate": "user-invocable-only",
+    "ponytail": "user-invocable-only",
+    "ponytail-audit": "user-invocable-only",
+    "ponytail-debt": "user-invocable-only",
+    "ponytail-gain": "user-invocable-only",
+    "ponytail-help": "user-invocable-only",
+    "ponytail-review": "user-invocable-only",
+    "agnes-ai-media": "user-invocable-only"
   },
   "autoLaunchDesired": true,
   "officeFileAssociationsRepairMarker": "v10:win32:5.12.3:C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\WorkBuddy.exe:C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.3:WorkBuddy:user:1796234242000:aac,csv,doc,docm,docx,dot,dotm,dotx,html,jpeg,jpg,m4a,md,mp3,pdf,png,pot,potm,potx,ppt,pptm,pptx,txt,wav,webp,wps,wpt,xls,xlsm,xlsx,xlt,xltm,xltx,xmind",
