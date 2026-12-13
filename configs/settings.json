@@ -25,7 +25,7 @@
     "workbuddy-pptx@workbuddy-builtin": true,
     "workbuddy-docx@workbuddy-builtin": true,
     "wecom-a2a-auth@workbuddy-builtin": true,
-    "browser-use@workbuddy-browser-use": false,
+    "browser-use@workbuddy-browser-use": true,
     "wecom-unified@workbuddy-wecom-unified": false,
     "tencent-docs@workbuddy-connector-plugins-official": false,
     "tmeet@workbuddy-connector-plugins-official": false,
@@ -1528,7 +1528,7 @@
     "networkDenyAllMigrated": true
   },
   "skillOverrides": {
-    "browser-use": "off",
+    "browser-use": "user-invocable-only",
     "minimax-image-generation": "off",
     "tencentcloud-ocr": "user-invocable-only",
     "ocr-extractor-zh": "user-invocable-only",
