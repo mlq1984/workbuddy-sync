@@ -29,8 +29,8 @@
     "wecom-unified@workbuddy-wecom-unified": false,
     "tencent-docs@workbuddy-connector-plugins-official": false,
     "tmeet@workbuddy-connector-plugins-official": false,
-    "tencent-xmind@workbuddy-builtin": true,
-    "computer-use@workbuddy-computer-use": false
+    "computer-use@workbuddy-computer-use": false,
+    "workbuddy-xmind@workbuddy-builtin": true
   },
   "claw": {
     "channels": {
@@ -177,7 +177,7 @@
     ],
     "orderedRules": {
       "file": {
-        "presetVersion": 8,
+        "presetVersion": 11,
         "customized": false,
         "rules": [
           {
@@ -428,6 +428,42 @@
             "source": "preset",
             "path": ".codebuddy/settings.local.json",
             "isDirectory": false,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-149",
+            "source": "preset",
+            "path": "~/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-150",
+            "source": "preset",
+            "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-151",
+            "source": "preset",
+            "path": "C:\\Windows\\System32\\Tasks\\",
+            "isDirectory": true,
+            "read": "allow",
+            "write": "ask",
+            "delete": "ask"
+          },
+          {
+            "id": "file-preset-152",
+            "source": "preset",
+            "path": "C:\\Windows\\Tasks\\",
+            "isDirectory": true,
             "read": "allow",
             "write": "ask",
             "delete": "ask"

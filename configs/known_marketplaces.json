@@ -9,7 +9,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\cb_teams_marketplace",
     "description": "CodeBuddy Teams Marketplace - 团队协作与文档处理插件集合",
-    "lastUpdated": "2026-12-14T07:49:55.766Z",
+    "lastUpdated": "2026-12-19T02:01:30.193Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -22,8 +22,8 @@
       "url": "https://download.codebuddy.cn/plugin-marketplace/codebuddy-plugins-official-5926a78c-0c01-4db7-81fc-12fe6749ba9e.zip"
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\codebuddy-plugins-official",
-    "description": "Marketplace from https://download.codebuddy.cn/plugin-marketplace/codebuddy-plugins-official-5926a78c-0c01-4db7-81fc-12fe6749ba9e.zip",
-    "lastUpdated": "2026-12-14T07:49:47.035Z",
+    "description": "CodeBuddy 官方插件市场",
+    "lastUpdated": "2026-12-19T02:01:30.581Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -37,7 +37,7 @@
     "isBuiltIn": false,
     "autoUpdate": true,
     "description": "experts marketplace (auto-generated)",
-    "lastUpdated": "2026-12-14T07:49:55.715Z",
+    "lastUpdated": "2026-12-19T02:01:30.684Z",
     "manifest": {
       "name": "experts",
       "description": "experts marketplace (auto-generated)",
@@ -118,11 +118,11 @@
     "type": "directory",
     "source": {
       "source": "directory",
-      "path": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.3\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin"
+      "path": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.1\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin"
     },
-    "installLocation": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.3\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
-    "description": "Marketplace from C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.12.3\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
-    "lastUpdated": "2026-12-04T11:34:27.593Z",
+    "installLocation": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.1\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
+    "description": "Marketplace from C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.1\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
+    "lastUpdated": "2026-12-19T02:00:21.271Z",
     "autoUpdate": false,
     "isBuiltIn": true
   },
@@ -136,7 +136,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\workbuddy-wecom-unified",
     "description": "Marketplace from https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
-    "lastUpdated": "2026-12-17T00:59:41.020Z",
+    "lastUpdated": "2026-12-19T02:00:17.252Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
