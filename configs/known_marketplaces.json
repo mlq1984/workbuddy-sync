@@ -118,11 +118,11 @@
     "type": "directory",
     "source": {
       "source": "directory",
-      "path": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.1\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin"
+      "path": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.2\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin"
     },
-    "installLocation": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.1\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
-    "description": "Marketplace from C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.1\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
-    "lastUpdated": "2026-12-19T02:00:21.271Z",
+    "installLocation": "C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.2\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
+    "description": "Marketplace from C:\\Users\\king\\AppData\\Local\\Programs\\WorkBuddy\\versions\\5.13.2\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin",
+    "lastUpdated": "2026-12-19T15:45:47.592Z",
     "autoUpdate": false,
     "isBuiltIn": true
   },
@@ -136,7 +136,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\workbuddy-wecom-unified",
     "description": "Marketplace from https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
-    "lastUpdated": "2026-12-19T02:00:17.252Z",
+    "lastUpdated": "2026-12-20T00:55:32.311Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -149,7 +149,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\native-runtimes\\browser-use",
     "description": "WorkBuddy Browser Use plugin",
-    "lastUpdated": "2026-12-08T07:35:42.128Z",
+    "lastUpdated": "2026-12-19T02:08:10.202Z",
     "autoUpdate": false
   },
   "workbuddy-computer-use": {
@@ -162,6 +162,18 @@
     "installLocation": "C:\\Users\\king\\.workbuddy\\native-runtimes\\computer-use",
     "description": "WorkBuddy Computer Use plugin",
     "lastUpdated": "2026-12-04T11:42:52.892Z",
+    "autoUpdate": false
+  },
+  "workbuddy-hykit": {
+    "manifestName": "workbuddy-hykit",
+    "type": "directory",
+    "source": {
+      "source": "directory",
+      "path": "C:\\Users\\king\\.workbuddy\\native-runtimes\\hykit"
+    },
+    "installLocation": "C:\\Users\\king\\.workbuddy\\native-runtimes\\hykit",
+    "description": "Marketplace from C:\\Users\\king\\.workbuddy\\native-runtimes\\hykit",
+    "lastUpdated": "2026-12-19T02:08:43.729Z",
     "autoUpdate": false
   }
 }
