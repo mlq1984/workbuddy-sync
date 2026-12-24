@@ -651,12 +651,12 @@
     "tmeet@workbuddy-connector-plugins-official": [
       {
         "scope": "user",
-        "installPath": "C:\\Users\\king\\.workbuddy\\plugins\\cache\\workbuddy-connector-plugins-official\\tmeet\\1.1.4-wb.344585c6e2ccb7f3-28ffbd1bcbc5ac290aea4c96cc7403fdd0dbb5a444b5d73856be14445ad5c67f",
-        "archiveSha256": "28ffbd1bcbc5ac290aea4c96cc7403fdd0dbb5a444b5d73856be14445ad5c67f",
-        "version": "1.1.4+wb.344585c6e2ccb7f3-28ffbd1bcbc5ac290aea4c96cc7403fdd0dbb5a444b5d73856be14445ad5c67f",
-        "resolvedVersion": "1.1.4+wb.344585c6e2ccb7f3",
+        "installPath": "C:\\Users\\king\\.workbuddy\\plugins\\cache\\workbuddy-connector-plugins-official\\tmeet\\1.1.5-wb.eeecd2710aac586c-b53a40a1e9846a192dcdec14a8dbaaa6b0ca42a3e3485bd72720ddd50015092f",
+        "archiveSha256": "b53a40a1e9846a192dcdec14a8dbaaa6b0ca42a3e3485bd72720ddd50015092f",
+        "version": "1.1.5+wb.eeecd2710aac586c-b53a40a1e9846a192dcdec14a8dbaaa6b0ca42a3e3485bd72720ddd50015092f",
+        "resolvedVersion": "1.1.5+wb.eeecd2710aac586c",
         "installedAt": "2026-11-12T05:10:35.453Z",
-        "lastUpdated": "2026-12-12T06:20:17.305Z"
+        "lastUpdated": "2026-12-23T07:46:23.137Z"
       }
     ],
     "welcomemode-claw@workbuddy-builtin": [

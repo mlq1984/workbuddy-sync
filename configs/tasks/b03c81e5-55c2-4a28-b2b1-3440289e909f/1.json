@@ -1,0 +1,9 @@
+{
+  "subject": "Overlay text + render poster-final.jpg 2160x3840",
+  "description": "Overlay the four text lines onto poster-bg-v3.png via HTML/CSS, output 2160x3840 poster-final.jpg",
+  "activeForm": "Rendering final poster JPG",
+  "status": "completed",
+  "id": "1",
+  "createdAt": 1798014455969,
+  "updatedAt": 1798014721792
+}
