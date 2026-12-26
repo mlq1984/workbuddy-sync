@@ -4,12 +4,12 @@
     "type": "zip",
     "source": {
       "source": "zip",
-      "path": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-8c7a0dbb-22f3-4d5a-9360-5ce88e16c819.zip",
-      "url": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-8c7a0dbb-22f3-4d5a-9360-5ce88e16c819.zip"
+      "path": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-973bda1b-3d72-423b-8a7a-809002d31753.zip",
+      "url": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-973bda1b-3d72-423b-8a7a-809002d31753.zip"
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\cb_teams_marketplace",
-    "description": "CodeBuddy Teams Marketplace - 团队协作与文档处理插件集合",
-    "lastUpdated": "2026-12-23T07:06:57.892Z",
+    "description": "Marketplace from https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-973bda1b-3d72-423b-8a7a-809002d31753.zip",
+    "lastUpdated": "2026-12-26T00:24:59.734Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -23,7 +23,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\codebuddy-plugins-official",
     "description": "CodeBuddy 官方插件市场",
-    "lastUpdated": "2026-12-23T07:06:58.264Z",
+    "lastUpdated": "2026-12-26T00:25:07.257Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -37,7 +37,7 @@
     "isBuiltIn": false,
     "autoUpdate": true,
     "description": "experts marketplace (auto-generated)",
-    "lastUpdated": "2026-12-23T07:06:58.358Z",
+    "lastUpdated": "2026-12-26T00:25:06.939Z",
     "manifest": {
       "name": "experts",
       "description": "experts marketplace (auto-generated)",
@@ -136,7 +136,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\workbuddy-wecom-unified",
     "description": "Marketplace from https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
-    "lastUpdated": "2026-12-25T00:55:49.211Z",
+    "lastUpdated": "2026-12-26T00:56:03.522Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
