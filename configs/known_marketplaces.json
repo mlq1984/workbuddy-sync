@@ -8,8 +8,8 @@
       "url": "https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-973bda1b-3d72-423b-8a7a-809002d31753.zip"
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\cb_teams_marketplace",
-    "description": "Marketplace from https://download.codebuddy.cn/plugin-marketplace/cb_teams_marketplace-973bda1b-3d72-423b-8a7a-809002d31753.zip",
-    "lastUpdated": "2026-12-26T00:24:59.734Z",
+    "description": "CodeBuddy Teams Marketplace - 团队协作与文档处理插件集合",
+    "lastUpdated": "2026-12-29T03:08:29.381Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -23,7 +23,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\codebuddy-plugins-official",
     "description": "CodeBuddy 官方插件市场",
-    "lastUpdated": "2026-12-26T00:25:07.257Z",
+    "lastUpdated": "2026-12-29T03:08:29.670Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
@@ -37,7 +37,7 @@
     "isBuiltIn": false,
     "autoUpdate": true,
     "description": "experts marketplace (auto-generated)",
-    "lastUpdated": "2026-12-26T00:25:06.939Z",
+    "lastUpdated": "2026-12-29T03:08:29.768Z",
     "manifest": {
       "name": "experts",
       "description": "experts marketplace (auto-generated)",
@@ -136,7 +136,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\workbuddy-wecom-unified",
     "description": "Marketplace from https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
-    "lastUpdated": "2026-12-29T00:56:16.403Z",
+    "lastUpdated": "2026-12-30T00:56:22.668Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },
