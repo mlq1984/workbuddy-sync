@@ -110,7 +110,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\workbuddy-connector-plugins-official",
     "description": "Marketplace from provider:workbuddy-connector-plugins-official",
-    "lastUpdated": "2026-12-23T07:46:18.584Z",
+    "lastUpdated": "2026-12-30T03:56:48.913Z",
     "autoUpdate": false
   },
   "workbuddy-builtin": {
@@ -136,7 +136,7 @@
     },
     "installLocation": "C:\\Users\\king\\.workbuddy\\plugins\\marketplaces\\workbuddy-wecom-unified",
     "description": "Marketplace from https://static.workbuddy.cn/wecom-skills/wecom-unified.zip",
-    "lastUpdated": "2026-12-30T00:56:22.668Z",
+    "lastUpdated": "2026-12-31T00:56:23.855Z",
     "autoUpdate": true,
     "isBuiltIn": true
   },

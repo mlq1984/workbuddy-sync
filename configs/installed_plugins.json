@@ -485,12 +485,12 @@
     "wecom@workbuddy-connector-plugins-official": [
       {
         "scope": "user",
-        "installPath": "C:\\Users\\king\\.workbuddy\\plugins\\cache\\workbuddy-connector-plugins-official\\wecom\\1.0.3-wb.67bcf8023eae2260-d7937f22cebc624ffe05d779bbde1468c760ade61427f3134b2a041faaf3dd47",
-        "archiveSha256": "d7937f22cebc624ffe05d779bbde1468c760ade61427f3134b2a041faaf3dd47",
-        "version": "1.0.3+wb.67bcf8023eae2260-d7937f22cebc624ffe05d779bbde1468c760ade61427f3134b2a041faaf3dd47",
-        "resolvedVersion": "1.0.3+wb.67bcf8023eae2260",
+        "installPath": "C:\\Users\\king\\.workbuddy\\plugins\\cache\\workbuddy-connector-plugins-official\\wecom\\1.0.3-wb.cf7a3d9e2b8bc07c-6142079e67b8aa9761bc90fd3802b6afc2660113c6b3e1482318eba3a128a347",
+        "archiveSha256": "6142079e67b8aa9761bc90fd3802b6afc2660113c6b3e1482318eba3a128a347",
+        "version": "1.0.3+wb.cf7a3d9e2b8bc07c-6142079e67b8aa9761bc90fd3802b6afc2660113c6b3e1482318eba3a128a347",
+        "resolvedVersion": "1.0.3+wb.cf7a3d9e2b8bc07c",
         "installedAt": "2026-10-03T07:20:44.921Z",
-        "lastUpdated": "2026-11-25T15:16:51.589Z"
+        "lastUpdated": "2026-12-30T03:56:54.049Z"
       }
     ],
     "skill-workbuddy-finance-skill@workbuddy-builtin": [
