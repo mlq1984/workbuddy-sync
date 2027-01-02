@@ -463,12 +463,12 @@
     "ima-mcp@workbuddy-connector-plugins-official": [
       {
         "scope": "user",
-        "installPath": "C:\\Users\\king\\.workbuddy\\plugins\\cache\\workbuddy-connector-plugins-official\\ima-mcp\\0.0.0-wb.fac085d46643602c-f693f5323a7f03ade1842e93e718cd19fc073696b46c0b99762a77a4d689e1e8",
-        "archiveSha256": "f693f5323a7f03ade1842e93e718cd19fc073696b46c0b99762a77a4d689e1e8",
-        "version": "0.0.0+wb.fac085d46643602c-f693f5323a7f03ade1842e93e718cd19fc073696b46c0b99762a77a4d689e1e8",
-        "resolvedVersion": "0.0.0+wb.fac085d46643602c",
+        "installPath": "C:\\Users\\king\\.workbuddy\\plugins\\cache\\workbuddy-connector-plugins-official\\ima-mcp\\0.0.0-personal.745d23b0da42.prod-88569287e932509e91946e1690f23131f9e65042f617df548d9460c9e0d7d390",
+        "archiveSha256": "88569287e932509e91946e1690f23131f9e65042f617df548d9460c9e0d7d390",
+        "version": "0.0.0+personal.745d23b0da42.prod-88569287e932509e91946e1690f23131f9e65042f617df548d9460c9e0d7d390",
+        "resolvedVersion": "0.0.0+personal.745d23b0da42.prod",
         "installedAt": "2026-10-03T01:20:19.298Z",
-        "lastUpdated": "2026-12-19T15:45:43.467Z"
+        "lastUpdated": "2027-01-01T14:47:22.229Z"
       }
     ],
     "lexiang@workbuddy-connector-plugins-official": [
